@@ -1,0 +1,87 @@
+body{
+    background-color: rgba(59, 255, 190, 0.384);
+    margin: 0;
+}
+
+/* #region title */
+
+header{
+    background-color: white;
+    height: 70px;
+    line-height: 70px;
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    height: 50px;
+    vertical-align: middle;
+}
+
+h1{
+    vertical-align: middle;
+    display: inline;
+}
+
+/* #endregion title*/
+
+/* #region main*/
+
+.container
+{
+  width: 70%;
+  margin: 2rem auto;
+}
+
+/* #engregion main*/
+
+.card
+{
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px grey;
+  padding: 1rem 2.5rem;
+  border-bottom: 2px solid gray;
+}
+
+details
+{
+  margin-bottom: 2rem;
+}
+
+summary
+{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-bottom: 5px;
+  color: red;
+}
+
+thead{
+    color: blue;
+}
+
+ul{
+    list-style-type: circle;
+}
+
+.negative{
+    color: red;
+}
+
+b{
+    color: rgb(0, 251, 0);
+}
+
+strong{
+    color: blue;
+}
+
+/* #region footer */
+
+.illusion{
+    height: 200px;
+    width: 150px;
+}
+
+/* #engregion footer */
